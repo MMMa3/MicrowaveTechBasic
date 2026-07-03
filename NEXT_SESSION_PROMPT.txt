@@ -1,0 +1,42 @@
+你现在要恢复一个已经生成的会话交接，并继续帮助我学习《微波技术基础》。
+
+当前项目目录是课程资料目录，路径在上一台机器上为：
+
+/home/mmm/Documents/PersonalDocs/MicrowaveTech
+
+如果新机器路径不同，请以当前打开的资料目录为准。请先读取：
+
+1. SESSION_HANDOFF.md
+2. .session_handoffs/protocol/NEW_SESSION_PROTOCOL.md
+3. .session_handoffs/handoffs/2026/07/20260703-194241-codex-microwavetech-basic-chapter-2-study-hand-anon64bb3c/START_HERE.md
+4. 该 START_HERE.md 中列出的 handoff.md、ledger.md、brief.md、access.md、secret-decisions.md、verification.md
+
+恢复后请先反馈：
+
+- 你读取了哪些文件；
+- 上一会话主要做了什么；
+- 当前目录是否看起来是同一个课程资料目录；
+- 有哪些权限、Git、SSH 或资料缺口；
+- 下一步最安全的动作。
+
+学习偏好：
+
+- 请用中文；
+- 假设我只学过前置课但对微波原理几乎零基础；
+- 讲解时先说直观物理意义，再说公式，再说考试怎么用；
+- 以老师课件为主，必要时参考《微波技术基础_廖承恩_94版本.pdf》。
+
+我们已经讲过第二章总览、2.1-2.3、波动方程通解和 A1/A2、无耗线/低耗线特性参数、始端/终端/信号源与负载条件解、分布参数阻抗、反射参量、驻波参量、输入阻抗/视在阻抗。
+
+另外，上一会话尝试初始化 Git 并连接远程：
+
+git@github.com:MMMa3/MicrowaveTechBasic.git
+
+但因为当时环境里的 .git 目录只读，git init 没能完成。若当前环境 .git 可写，请继续完成：
+
+git init
+git remote add origin git@github.com:MMMa3/MicrowaveTechBasic.git
+
+如果 origin 已存在，则改用：
+
+git remote set-url origin git@github.com:MMMa3/MicrowaveTechBasic.git

@@ -1,0 +1,24 @@
+{
+  "agent": "codex",
+  "created_at": "2026-07-03T19:42:41+08:00",
+  "git_branch": null,
+  "git_remote_origin": null,
+  "git_root": null,
+  "handoff_dir": "/home/mmm/Documents/PersonalDocs/MicrowaveTech/.session_handoffs/handoffs/2026/07/20260703-194241-codex-microwavetech-basic-chapter-2-study-hand-anon64bb3c",
+  "handoff_home": "/home/mmm/Documents/PersonalDocs/MicrowaveTech/.session_handoffs",
+  "handoff_id": "20260703-194241-codex-microwavetech-basic-chapter-2-study-hand-anon64bb3c",
+  "profile": "general",
+  "project_fingerprint": "15bf8aaa68b6",
+  "project_fingerprint_kind": "local-markers",
+  "project_short_name": "microwavetech-basic-chapter-2-study-handoff",
+  "protocol_paths": {
+    "new_session": "/home/mmm/Documents/PersonalDocs/MicrowaveTech/.session_handoffs/protocol/NEW_SESSION_PROTOCOL.md",
+    "profile": "/home/mmm/Documents/PersonalDocs/MicrowaveTech/.session_handoffs/protocol/profiles/general.md",
+    "secret_transfer": "/home/mmm/Documents/PersonalDocs/MicrowaveTech/.session_handoffs/protocol/SECRET_TRANSFER_PROTOCOL.md"
+  },
+  "resume_policy": "Read resume rules, read this handoff, verify the current directory is the same project or task, then bind it as PROJECT_ROOT if it matches.",
+  "schema_version": 1,
+  "source_root": "/home/mmm/Documents/PersonalDocs/MicrowaveTech",
+  "source_session_id": null,
+  "title": "MicrowaveTech Basic chapter 2 study handoff"
+}
